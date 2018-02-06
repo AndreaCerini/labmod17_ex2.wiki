@@ -1,3 +1,5 @@
+# MODELLAZIONE VITE
+
 ### 1_ Creare una spring, regolare i valori Height (es. 80), Diameter (es. 10), Turns (es. 30) secondo le proprie necessità, portare il valore di seg/turn a 6, quello di sides a 4 e quello regolare diameter in base alle proprie esigenze (es. 1,5). Convertire l'oggetto in Editable Poly
 ![](https://github.com/AndreaCerini/labmod17_ex2/blob/master/img/tutorial/1.JPG)
 ### 2_ Passare a vista TOP ed eliminare gli edge interni come in foto
